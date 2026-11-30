@@ -1,11 +1,11 @@
 {
-  "version": "2.2.18",
-  "release_date": "2026-11-25",
-  "url": "https://github.com/sajiidoji/carimprint-releases/releases/download/v2.2.18/CARIMPRINT_Installer.exe",
-  "sha256": "b1e5770e8a9cdba6eada3813cfa59302f9651fa59e8c97637254570eaf00538b",
+  "version": "2.2.19",
+  "release_date": "2026-11-30",
+  "url": "https://github.com/sajiidoji/carimprint-releases/releases/download/v2.2.19/CARIMPRINT_Installer.exe",
+  "sha256": "06402e7428593b7856cc734ef73d8dd0d740f486d84483e3598418802b78011f",
   "mandatory": false,
-  "changelog": "• Добавлено переключение языка интерфейса (RU / EN) в правом верхнем углу окна с сохранением выбора\n• Переведены все панели, опции, статусы и диалоги активации / SSH / OTA",
-  "installer_sha256": "b1e5770e8a9cdba6eada3813cfa59302f9651fa59e8c97637254570eaf00538b",
-  "installer_size": 88382477,
-  "installer_url": "https://github.com/sajiidoji/carimprint-releases/releases/download/v2.2.18/CARIMPRINT_Installer.exe"
+  "changelog": "• Добавлено приложение KOMBI Skins PRO v1.2.0 (4 скина приборной панели, платное, активируется ключом m_xdrive)\n• Исправлены наложение на штатную приборку, обрезка пиктограмм и часов, перекрытие уведомлений",
+  "installer_sha256": "06402e7428593b7856cc734ef73d8dd0d740f486d84483e3598418802b78011f",
+  "installer_size": 90837882,
+  "installer_url": "https://github.com/sajiidoji/carimprint-releases/releases/download/v2.2.19/CARIMPRINT_Installer.exe"
 }
