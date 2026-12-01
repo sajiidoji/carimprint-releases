@@ -1,11 +1,11 @@
 {
-  "version": "2.3.1",
+  "version": "2.3.2",
   "release_date": "2026-12-01",
-  "url": "https://github.com/sajiidoji/carimprint-releases/releases/download/v2.3.1/CARIMPRINT_Installer.exe",
-  "sha256": "7ee234ffa8a164c3d93625fb39b3db385cb9719e36165b56ca7e0b6059899de1",
+  "url": "https://github.com/sajiidoji/carimprint-releases/releases/latest/download/CARIMPRINT_Installer.exe",
+  "sha256": "77c7fc97005b231ecb7abf8f086c129099747015fc7c8b6458beb651a61881ae",
   "mandatory": false,
-  "changelog": "• Полностью исправлено восстановление CAFD по UDS/DoIP: 10 03 -> 10 41, SecurityAccess 27 01/02 (M7F1), запись 0x3000..0x3016 по порядку, проверка подписи 31 01 0F 01, запись CPS 2E 37 FE, ECU Reset 11 01 и побайтовая проверка чтением\n• Подтверждено на живом MGU (23/23 блоков совпали побайтно)",
-  "installer_sha256": "7ee234ffa8a164c3d93625fb39b3db385cb9719e36165b56ca7e0b6059899de1",
-  "installer_size": 90870278,
-  "installer_url": "https://github.com/sajiidoji/carimprint-releases/releases/download/v2.3.1/CARIMPRINT_Installer.exe"
+  "changelog": "• Добавлено PRO-приложение STROBE PRO (strobe_ctrl v1.0.0) — стробоскопы дальнего света (Wig-Wag, Quad Burst, Double Flash, Hyper Sync)\n• Прямое HSFZ TCP-соединение с BDC для сверхбыстрого синхронного мигания без задержек и без ошибок по ДХО/поворотникам",
+  "installer_sha256": "77c7fc97005b231ecb7abf8f086c129099747015fc7c8b6458beb651a61881ae",
+  "installer_size": 91968584,
+  "installer_url": "https://github.com/sajiidoji/carimprint-releases/releases/download/v2.3.2/CARIMPRINT_Installer.exe"
 }
