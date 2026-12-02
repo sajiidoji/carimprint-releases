@@ -1,11 +1,11 @@
 {
   "version": "1.1.4",
   "url": "https://github.com/sajiidoji/carimprint-releases/releases/latest/download/CARIMPRINT_NBT_Suite_Installer.exe",
-  "sha256": "d35eb404abf03b082050633df2a9664bed8dc36c71098b748ab7bfadf16fd41e",
+  "sha256": "a05951d621776e5086bfbe202bc5232cc3e3202ebf7eb3b7bf0f8a0aec5aa9e5",
   "mandatory": false,
   "changelog": "v1.1.4: Добавлен автономный плагин SpeedCam (Антирадар СНГ, тариф PRO) с офлайн-базой 15 331 камер по России, Украине, Беларуси, Казахстану, Армении, Грузии, Кыргызстану и странам СНГ, чтением штатного GPS автомобиля и выводом предупреждений на приборную панель KOMBI.",
-  "release_date": "2026-12-01",
-  "installer_sha256": "d35eb404abf03b082050633df2a9664bed8dc36c71098b748ab7bfadf16fd41e",
-  "installer_size": 20577015,
+  "release_date": "2026-12-02",
+  "installer_sha256": "a05951d621776e5086bfbe202bc5232cc3e3202ebf7eb3b7bf0f8a0aec5aa9e5",
+  "installer_size": 20580300,
   "installer_url": "https://github.com/sajiidoji/carimprint-releases/releases/download/nbt-v1.1.4/CARIMPRINT_NBT_Suite_Installer.exe"
 }
