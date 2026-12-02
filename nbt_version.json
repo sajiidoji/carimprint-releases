@@ -1,11 +1,11 @@
 {
-  "version": "1.1.6",
+  "version": "1.1.7",
   "url": "https://github.com/sajiidoji/carimprint-releases/releases/latest/download/CARIMPRINT_NBT_Suite_Installer.exe",
-  "sha256": "a854b44a8dc79dd0cbd433e5c3b08a14d9a67077f69956afa15e06ee574380fe",
+  "sha256": "bb0c6b92c6b62a3cbbb1c3f4b9badf205c57923ddbc24dcaf6bf7cd2d06560b1",
   "mandatory": false,
-  "changelog": "v1.1.6: Улучшенный M_XDrive (таймаут 2600 мс для DSC_25, прямой опрос раздатки 0x19 22 40 02 / 22 DB 32, проверка EGS Park для F/G-серий, окно подробного статуса 103 с кнопкой Назад); фикс выхода из Flash-режима после OPT_DEBUG + кнопка «Выход из Flash»; оптимизация SpeedCam и LiveData.",
-  "release_date": "2026-12-02",
-  "installer_sha256": "a854b44a8dc79dd0cbd433e5c3b08a14d9a67077f69956afa15e06ee574380fe",
-  "installer_size": 20581643,
-  "installer_url": "https://github.com/sajiidoji/carimprint-releases/releases/download/nbt-v1.1.6/CARIMPRINT_NBT_Suite_Installer.exe"
+  "changelog": "v1.1.7: Исправлено управление контроллером (прямые raAction и кнопка языка) в SpeedCam, LiveData и DtcScanner; добавлено логирование пробы KOMBI/GPS в SpeedCam; токены CarPlay переведены с 5 на 3 VIN (CI-CP3-).",
+  "release_date": "2026-12-03",
+  "installer_sha256": "bb0c6b92c6b62a3cbbb1c3f4b9badf205c57923ddbc24dcaf6bf7cd2d06560b1",
+  "installer_size": 20582167,
+  "installer_url": "https://github.com/sajiidoji/carimprint-releases/releases/download/nbt-v1.1.7/CARIMPRINT_NBT_Suite_Installer.exe"
 }
