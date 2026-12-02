@@ -1,11 +1,11 @@
 {
-  "version": "1.1.5",
+  "version": "1.1.6",
   "url": "https://github.com/sajiidoji/carimprint-releases/releases/latest/download/CARIMPRINT_NBT_Suite_Installer.exe",
-  "sha256": "9bcd9e760c3206a74e3500df6f68e8593058179974f563d36b825df5cd9345f8",
+  "sha256": "a854b44a8dc79dd0cbd433e5c3b08a14d9a67077f69956afa15e06ee574380fe",
   "mandatory": false,
-  "changelog": "v1.1.5: Исправлен M_XDrive (чтение скорости через штатный CDS вместо 01 0D, неблокирующий HSFZ и выбор 2WD/4WD/Обновить/OPTION прямо на главном экране без застревания в подменю); исправлен выход из Flash-режима после OPT_DEBUG + добавлена кнопка «Выход из Flash»; оптимизированы строки и кэш UI в SpeedCam и LiveData.",
+  "changelog": "v1.1.6: Улучшенный M_XDrive (таймаут 2600 мс для DSC_25, прямой опрос раздатки 0x19 22 40 02 / 22 DB 32, проверка EGS Park для F/G-серий, окно подробного статуса 103 с кнопкой Назад); фикс выхода из Flash-режима после OPT_DEBUG + кнопка «Выход из Flash»; оптимизация SpeedCam и LiveData.",
   "release_date": "2026-12-02",
-  "installer_sha256": "9bcd9e760c3206a74e3500df6f68e8593058179974f563d36b825df5cd9345f8",
-  "installer_size": 20581341,
-  "installer_url": "https://github.com/sajiidoji/carimprint-releases/releases/download/nbt-v1.1.5/CARIMPRINT_NBT_Suite_Installer.exe"
+  "installer_sha256": "a854b44a8dc79dd0cbd433e5c3b08a14d9a67077f69956afa15e06ee574380fe",
+  "installer_size": 20581643,
+  "installer_url": "https://github.com/sajiidoji/carimprint-releases/releases/download/nbt-v1.1.6/CARIMPRINT_NBT_Suite_Installer.exe"
 }
