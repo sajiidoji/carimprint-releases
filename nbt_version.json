@@ -1,11 +1,11 @@
 {
-  "version": "1.1.8",
+  "version": "1.1.9",
   "url": "https://github.com/sajiidoji/carimprint-releases/releases/latest/download/CARIMPRINT_NBT_Suite_Installer.exe",
-  "sha256": "41307232422b77a4adbfd0a1484b055c053225f8dc41ffed42b1f502bc1d3502",
+  "sha256": "21eab9ba4ee5efdbfd4230b37d2110d5839a8a5093a97b658e508fbc3cad3201",
   "mandatory": false,
-  "changelog": "v1.1.8: DtcScanner расширен до 36 блоков F/G-серий + быстрый опрос; исправлен QNX POLLOUT (0x0002|0x0004) и подключение к шлюзу vlan73 (160.48.199.16) в DtcScanner, LiveData и M_XDrive; в LiveData добавлена честная проверка 0x71/NRC при сбросе ТО и фильтр SNA; для BoostDeck добавлена обёртка автопоиска шлюза vlan73/dwc0.",
+  "changelog": "v1.1.9: Обновлён плагин Android Auto (NbtAad) до v1.9.125 (устранены зависания и падения HmiMain3D/LayerManagerService); в deploy_engine.py при установке NbtAad по умолчанию отключён автозапуск (autostart=0) и включён NBT_NO_LOG=1.",
   "release_date": "2026-12-03",
-  "installer_sha256": "41307232422b77a4adbfd0a1484b055c053225f8dc41ffed42b1f502bc1d3502",
-  "installer_size": 20584711,
-  "installer_url": "https://github.com/sajiidoji/carimprint-releases/releases/download/nbt-v1.1.8/CARIMPRINT_NBT_Suite_Installer.exe"
+  "installer_sha256": "21eab9ba4ee5efdbfd4230b37d2110d5839a8a5093a97b658e508fbc3cad3201",
+  "installer_size": 20720873,
+  "installer_url": "https://github.com/sajiidoji/carimprint-releases/releases/download/nbt-v1.1.9/CARIMPRINT_NBT_Suite_Installer.exe"
 }
