@@ -1,11 +1,11 @@
 {
-  "version": "1.1.10",
+  "version": "1.1.11",
   "url": "https://github.com/sajiidoji/carimprint-releases/releases/latest/download/CARIMPRINT_NBT_Suite_Installer.exe",
-  "sha256": "1337db8f9d0d7b7c3d5018661d13c9cbab1c188f75d33170c0efa1d5cfed6bb8",
+  "sha256": "57f0a6d4a4a50da4412cebcda099106bbb4d131a202a5a99d5c830c8800ea12b",
   "mandatory": false,
-  "changelog": "v1.1.10: Исправлен аппаратный сбой выравнивания (HmiMain3D SIGBUS) в DtcScanner, M_XDrive и LiveData (-mno-unaligned-access + aligned(4)); в deploy_engine.py добавлены правила pf (TCP 6801 / UDP 6811 на vlan73 и dwc0) и автосохранение IP шлюза автомобиля (carimprint_zgw_ip.txt); в M_XDrive добавлена поддержка EGS DA2E b4=0x00 для P при заглушенном ДВС (F97/F98/M-серии).",
-  "release_date": "2026-12-03",
-  "installer_sha256": "1337db8f9d0d7b7c3d5018661d13c9cbab1c188f75d33170c0efa1d5cfed6bb8",
-  "installer_size": 20723280,
-  "installer_url": "https://github.com/sajiidoji/carimprint-releases/releases/download/nbt-v1.1.10/CARIMPRINT_NBT_Suite_Installer.exe"
+  "changelog": "v1.1.11: SpeedCam — возвращён флажок финиша (kDestination) и повторный опрос приборки 160.48.199.96:30502; LiveData — универсальные UDS-команды F/G-серий (заслонка 2F 61 1E, вентилятор 90% 2F 61 18 с удержанием, сброс ТО 2E 10 01 + фолбэк 31 01 A0 02, регистрация АКБ BDC 0x40, P2* 2500мс при 0x78, индикация [OK]/[NRC] на кнопках); BoostDeck — перенос в ConnectedDrive, новый ярлык 64001.png и чтение carimprint_zgw_ip.txt.",
+  "release_date": "2026-12-04",
+  "installer_sha256": "57f0a6d4a4a50da4412cebcda099106bbb4d131a202a5a99d5c830c8800ea12b",
+  "installer_size": 20739684,
+  "installer_url": "https://github.com/sajiidoji/carimprint-releases/releases/download/nbt-v1.1.11/CARIMPRINT_NBT_Suite_Installer.exe"
 }
