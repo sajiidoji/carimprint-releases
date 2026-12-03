@@ -1,11 +1,11 @@
 {
-  "version": "1.1.9",
+  "version": "1.1.10",
   "url": "https://github.com/sajiidoji/carimprint-releases/releases/latest/download/CARIMPRINT_NBT_Suite_Installer.exe",
-  "sha256": "21eab9ba4ee5efdbfd4230b37d2110d5839a8a5093a97b658e508fbc3cad3201",
+  "sha256": "1337db8f9d0d7b7c3d5018661d13c9cbab1c188f75d33170c0efa1d5cfed6bb8",
   "mandatory": false,
-  "changelog": "v1.1.9: Обновлён плагин Android Auto (NbtAad) до v1.9.125 (устранены зависания и падения HmiMain3D/LayerManagerService); в deploy_engine.py при установке NbtAad по умолчанию отключён автозапуск (autostart=0) и включён NBT_NO_LOG=1.",
+  "changelog": "v1.1.10: Исправлен аппаратный сбой выравнивания (HmiMain3D SIGBUS) в DtcScanner, M_XDrive и LiveData (-mno-unaligned-access + aligned(4)); в deploy_engine.py добавлены правила pf (TCP 6801 / UDP 6811 на vlan73 и dwc0) и автосохранение IP шлюза автомобиля (carimprint_zgw_ip.txt); в M_XDrive добавлена поддержка EGS DA2E b4=0x00 для P при заглушенном ДВС (F97/F98/M-серии).",
   "release_date": "2026-12-03",
-  "installer_sha256": "21eab9ba4ee5efdbfd4230b37d2110d5839a8a5093a97b658e508fbc3cad3201",
-  "installer_size": 20720873,
-  "installer_url": "https://github.com/sajiidoji/carimprint-releases/releases/download/nbt-v1.1.9/CARIMPRINT_NBT_Suite_Installer.exe"
+  "installer_sha256": "1337db8f9d0d7b7c3d5018661d13c9cbab1c188f75d33170c0efa1d5cfed6bb8",
+  "installer_size": 20723280,
+  "installer_url": "https://github.com/sajiidoji/carimprint-releases/releases/download/nbt-v1.1.10/CARIMPRINT_NBT_Suite_Installer.exe"
 }
