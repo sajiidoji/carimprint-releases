@@ -1,11 +1,11 @@
 {
   "version": "1.1.13",
   "url": "https://github.com/sajiidoji/carimprint-releases/releases/latest/download/CARIMPRINT_NBT_Suite_Installer.exe",
-  "sha256": "72e3fbe606c369bc625b40c8520f2013abf2c156a32e2b81d60b33eeac05f078",
+  "sha256": "52788bfc87c7476d5823af4c5f119a2177ea47b875478577b7eb0f97630c5f57",
   "mandatory": false,
-  "changelog": "v1.1.13: Автоматическое переключение HSFZ адреса тестера 0xF4 -> 0xF5 при занятой сессии (LiveData, xDrive, DtcScanner) + добавлена аркадная игра M-Racer (BmwRacer) в меню iDrive.",
+  "changelog": "v1.1.13: Автоматическое переключение HSFZ адреса тестера 0xF4 -> 0xF5 при занятой сессии (LiveData, xDrive, DtcScanner).",
   "release_date": "2026-12-04",
-  "installer_sha256": "72e3fbe606c369bc625b40c8520f2013abf2c156a32e2b81d60b33eeac05f078",
-  "installer_size": 20759693,
+  "installer_sha256": "52788bfc87c7476d5823af4c5f119a2177ea47b875478577b7eb0f97630c5f57",
+  "installer_size": 20742966,
   "installer_url": "https://github.com/sajiidoji/carimprint-releases/releases/download/nbt-v1.1.13/CARIMPRINT_NBT_Suite_Installer.exe"
 }
