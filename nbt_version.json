@@ -1,11 +1,11 @@
 {
-  "version": "1.1.13",
+  "version": "1.1.14",
   "url": "https://github.com/sajiidoji/carimprint-releases/releases/latest/download/CARIMPRINT_NBT_Suite_Installer.exe",
-  "sha256": "52788bfc87c7476d5823af4c5f119a2177ea47b875478577b7eb0f97630c5f57",
+  "sha256": "fa3a7960c8e3b825787b854adad380199e2a7da8d62721eff6f965db2cdf87bf",
   "mandatory": false,
-  "changelog": "v1.1.13: Автоматическое переключение HSFZ адреса тестера 0xF4 -> 0xF5 при занятой сессии (LiveData, xDrive, DtcScanner).",
-  "release_date": "2026-12-04",
-  "installer_sha256": "52788bfc87c7476d5823af4c5f119a2177ea47b875478577b7eb0f97630c5f57",
-  "installer_size": 20742966,
-  "installer_url": "https://github.com/sajiidoji/carimprint-releases/releases/download/nbt-v1.1.13/CARIMPRINT_NBT_Suite_Installer.exe"
+  "changelog": "v1.1.14: Исправлена коллизия entryButtonFocusID (BoostDeck/xDrive и WinterMode/SpeedCam), вызывавшая перезагрузку HmiMain3D; исправлен boostdeck-collector-qnx на QNX (без tr, автоподбор ZGW IP); обновлен SpeedCam (MOST + Ethernet KOMBI) и приоритет LiveData.",
+  "release_date": "2026-12-05",
+  "installer_sha256": "fa3a7960c8e3b825787b854adad380199e2a7da8d62721eff6f965db2cdf87bf",
+  "installer_size": 20795085,
+  "installer_url": "https://github.com/sajiidoji/carimprint-releases/releases/download/nbt-v1.1.14/CARIMPRINT_NBT_Suite_Installer.exe"
 }
