@@ -1,11 +1,11 @@
 {
-  "version": "1.1.15",
+  "version": "1.1.16",
   "url": "https://github.com/sajiidoji/carimprint-releases/releases/latest/download/CARIMPRINT_NBT_Suite_Installer.exe",
-  "sha256": "bad2b2939e5378d4b602c25450a2ab0804f2088189071b59339bb7cf36d61c88",
+  "sha256": "b60e41d5de40eba8fc9e5fceb02aa29c4c615a5708c23d17d01cb4790c4fa5b7",
   "mandatory": false,
-  "changelog": "v1.1.15: Чистая пересборка с исправленным libSpeedCam.so (153 636 Б) для стабильной работы на G-серии и F-серии.",
-  "release_date": "2026-12-05",
-  "installer_sha256": "bad2b2939e5378d4b602c25450a2ab0804f2088189071b59339bb7cf36d61c88",
-  "installer_size": 20789019,
-  "installer_url": "https://github.com/sajiidoji/carimprint-releases/releases/download/nbt-v1.1.15/CARIMPRINT_NBT_Suite_Installer.exe"
+  "changelog": "v1.1.16: Обновлён BoostDeck (iDriveDeck v0.7.20) и добавлен автофоллбэк HSFZ -> MOST (DSYSMOSTServer 0x0F0B) для чтения DME (0x12) в DtcScanner и LiveData на авто без HSFZ-маршрута.",
+  "release_date": "2026-12-06",
+  "installer_sha256": "b60e41d5de40eba8fc9e5fceb02aa29c4c615a5708c23d17d01cb4790c4fa5b7",
+  "installer_size": 20797543,
+  "installer_url": "https://github.com/sajiidoji/carimprint-releases/releases/download/nbt-v1.1.16/CARIMPRINT_NBT_Suite_Installer.exe"
 }
