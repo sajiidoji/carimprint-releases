@@ -1,11 +1,11 @@
 {
-  "version": "1.2.0",
+  "version": "1.2.1",
   "url": "https://github.com/sajiidoji/carimprint-releases/releases/latest/download/CARIMPRINT_NBT_Suite_Installer.exe",
-  "installer_url": "https://github.com/sajiidoji/carimprint-releases/releases/download/nbt-v1.2.0/CARIMPRINT_NBT_Suite_Installer.exe",
-  "sha256": "2f260031fdc821544632cd9d198d7f06a7b9a80c0028e66443d8fc573a616b70",
-  "installer_sha256": "2f260031fdc821544632cd9d198d7f06a7b9a80c0028e66443d8fc573a616b70",
-  "installer_size": 20806649,
+  "installer_url": "https://github.com/sajiidoji/carimprint-releases/releases/download/nbt-v1.2.1/CARIMPRINT_NBT_Suite_Installer.exe",
+  "sha256": "127fc2b96d44ccc13cce59f9a02fdc2c63d15a188ccd4cc212625f7c26b3504f",
+  "installer_sha256": "127fc2b96d44ccc13cce59f9a02fdc2c63d15a188ccd4cc212625f7c26b3504f",
+  "installer_size": 20910069,
   "mandatory": false,
   "release_date": "2026-12-06",
-  "changelog": "v1.2.0: Изолированный MOST UDS-туннель (carimprint-most-uds + фоновый поток DtcScanner + фикс SIGBUS/DSI для без-Ethernet авто) + BoostDeck v0.7.20."
+  "changelog": "v1.2.1: LiveData F-series MOST HUD (0x82), PRG-профили DME (N55/N20/N26/B46/B58/S58/N63/S63/S63TU: 0x4402/0xEF59/0x4300/0x460A/0x586A/0x60DA/0x60FD/0x60C1), BoostDeck v0.7.20 в ConnectedDrive."
 }
