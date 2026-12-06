@@ -1,11 +1,11 @@
 {
-  "version": "1.2.1",
+  "version": "1.2.2",
   "url": "https://github.com/sajiidoji/carimprint-releases/releases/latest/download/CARIMPRINT_NBT_Suite_Installer.exe",
-  "installer_url": "https://github.com/sajiidoji/carimprint-releases/releases/download/nbt-v1.2.1/CARIMPRINT_NBT_Suite_Installer.exe",
-  "sha256": "127fc2b96d44ccc13cce59f9a02fdc2c63d15a188ccd4cc212625f7c26b3504f",
-  "installer_sha256": "127fc2b96d44ccc13cce59f9a02fdc2c63d15a188ccd4cc212625f7c26b3504f",
-  "installer_size": 20910069,
+  "installer_url": "https://github.com/sajiidoji/carimprint-releases/releases/download/nbt-v1.2.2/CARIMPRINT_NBT_Suite_Installer.exe",
+  "sha256": "6c162ff3e544c5e6dfaeee2f0f73045a6d739027c315974597b761accc2c4fd0",
+  "installer_sha256": "6c162ff3e544c5e6dfaeee2f0f73045a6d739027c315974597b761accc2c4fd0",
+  "installer_size": 20893949,
   "mandatory": false,
-  "release_date": "2026-12-06",
-  "changelog": "v1.2.1: LiveData F-series MOST HUD (0x82), PRG-профили DME (N55/N20/N26/B46/B58/S58/N63/S63/S63TU: 0x4402/0xEF59/0x4300/0x460A/0x586A/0x60DA/0x60FD/0x60C1), BoostDeck v0.7.20 в ConnectedDrive."
+  "release_date": "2026-12-07",
+  "changelog": "v1.2.2: xDrive (G30/F-series) автоматический сброс кэша ZGW и повторный поиск UDP 6811 после сна автомобиля; BoostDeck новый boostdeck-collector-qnx (HSFZ+MOST fallback, покомпонентный backoff без сброса кадра)."
 }
