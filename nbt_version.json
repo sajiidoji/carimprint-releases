@@ -1,11 +1,11 @@
 {
-  "version": "1.2.3",
+  "version": "1.2.4",
   "url": "https://github.com/sajiidoji/carimprint-releases/releases/latest/download/CARIMPRINT_NBT_Suite_Installer.exe",
-  "installer_url": "https://github.com/sajiidoji/carimprint-releases/releases/download/nbt-v1.2.3/CARIMPRINT_NBT_Suite_Installer.exe",
-  "sha256": "7ff6dd0e0872b47a18c94a2a6b833c0522fb0359b8b156835b116f2ff7f417a5",
-  "installer_sha256": "7ff6dd0e0872b47a18c94a2a6b833c0522fb0359b8b156835b116f2ff7f417a5",
-  "installer_size": 20892015,
+  "installer_url": "https://github.com/sajiidoji/carimprint-releases/releases/download/nbt-v1.2.4/CARIMPRINT_NBT_Suite_Installer.exe",
+  "sha256": "6ebd50f63b07026d728510c4a19710604e7d6e43e6ee0d4ff16c77f12511e0ae",
+  "installer_sha256": "6ebd50f63b07026d728510c4a19710604e7d6e43e6ee0d4ff16c77f12511e0ae",
+  "installer_size": 20894644,
   "mandatory": false,
   "release_date": "2026-12-07",
-  "changelog": "v1.2.3: xDrive (G30/F-series) увеличен таймаут connect() до 600 мс (UDP 6811 до 150 мс) + автоповтор через 400 мс при первом обрыве после сна автомобиля."
+  "changelog": "v1.2.4: SpeedCam (MOST HUDTerminal 6WA/F15) исправлена плавная перерисовка заливки стрелки (level != lastMostLevel) и цвет заливки по умолчанию (hud::g_fxColour = 11)."
 }
