@@ -2,10 +2,10 @@
   "version": "1.2.2",
   "url": "https://github.com/sajiidoji/carimprint-releases/releases/latest/download/CARIMPRINT_NBT_Suite_Installer.exe",
   "installer_url": "https://github.com/sajiidoji/carimprint-releases/releases/download/nbt-v1.2.2/CARIMPRINT_NBT_Suite_Installer.exe",
-  "sha256": "6c162ff3e544c5e6dfaeee2f0f73045a6d739027c315974597b761accc2c4fd0",
-  "installer_sha256": "6c162ff3e544c5e6dfaeee2f0f73045a6d739027c315974597b761accc2c4fd0",
-  "installer_size": 20893949,
+  "sha256": "090f6f0f9376b71e76281b5f7e583fd721271a46fa02ecc94f30854bfd359f23",
+  "installer_sha256": "090f6f0f9376b71e76281b5f7e583fd721271a46fa02ecc94f30854bfd359f23",
+  "installer_size": 20893663,
   "mandatory": false,
   "release_date": "2026-12-07",
-  "changelog": "v1.2.2: xDrive (G30/F-series) автоматический сброс кэша ZGW и повторный поиск UDP 6811 после сна автомобиля; BoostDeck новый boostdeck-collector-qnx (HSFZ+MOST fallback, покомпонентный backoff без сброса кадра)."
+  "changelog": "v1.2.2: xDrive (G30/F-series) автоматический сброс кэша ZGW и повторный поиск UDP 6811 после сна автомобиля; BoostDeck новый boostdeck-collector-qnx (HSFZ+MOST fallback, покомпонентный backoff без сброса кадра); прокрутка правой панели инсталлятора для небольших экранов."
 }
