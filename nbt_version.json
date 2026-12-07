@@ -1,11 +1,11 @@
 {
-  "version": "1.2.4",
+  "version": "1.2.5",
   "url": "https://github.com/sajiidoji/carimprint-releases/releases/latest/download/CARIMPRINT_NBT_Suite_Installer.exe",
-  "installer_url": "https://github.com/sajiidoji/carimprint-releases/releases/download/nbt-v1.2.4/CARIMPRINT_NBT_Suite_Installer.exe",
-  "sha256": "6ebd50f63b07026d728510c4a19710604e7d6e43e6ee0d4ff16c77f12511e0ae",
-  "installer_sha256": "6ebd50f63b07026d728510c4a19710604e7d6e43e6ee0d4ff16c77f12511e0ae",
-  "installer_size": 20894644,
+  "installer_url": "https://github.com/sajiidoji/carimprint-releases/releases/download/nbt-v1.2.5/CARIMPRINT_NBT_Suite_Installer.exe",
+  "sha256": "0bf95ac67aded87b772a79cea49dc5f1fc42500c7483ab3716dc465a5117595f",
+  "installer_sha256": "0bf95ac67aded87b772a79cea49dc5f1fc42500c7483ab3716dc465a5117595f",
+  "installer_size": 20895889,
   "mandatory": false,
   "release_date": "2026-12-07",
-  "changelog": "v1.2.4: SpeedCam (MOST HUDTerminal 6WA/F15) исправлена плавная перерисовка заливки стрелки (level != lastMostLevel) и цвет заливки по умолчанию (hud::g_fxColour = 11)."
+  "changelog": "v1.2.5: xDrive (F15/F-series) добавлен автоматический MOST UDS fallback через carimprint-most-uds (FBlock 0x06 / Routine 0x0F0B) для DSC (0x29), VTG (0x19) и EGS (0x18), когда HSFZ/ZGW недоступен с OMAP."
 }
