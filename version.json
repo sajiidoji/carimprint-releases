@@ -1,11 +1,11 @@
 {
-  "version": "2.3.3",
+  "version": "2.3.4",
   "release_date": "2026-12-10",
-  "url": "https://github.com/sajiidoji/carimprint-releases/releases/download/v2.3.3/CARIMPRINT_Installer.exe",
-  "sha256": "15cdffc18f828277c773a5cbd4a9bc41ff5b1150741c1f241fdfe9901ced10c7",
+  "url": "https://github.com/sajiidoji/carimprint-releases/releases/download/v2.3.4/CARIMPRINT_Installer.exe",
+  "sha256": "01615098c85ae4de73e737dd3d8a06d004333bcffde1acc48b95b6f9aa124be0",
   "mandatory": false,
-  "changelog": "• Исправлена ошибка 'Invalid packet blocking' при удалённой передаче крупных файлов (Remote Connection / Radmin + ENET)\n• Добавлены автоматические повторы SSH-подключения и переподключения при докачке файлов, уменьшен размер чанка для стабильной работы через ENET-форвардер",
-  "installer_sha256": "15cdffc18f828277c773a5cbd4a9bc41ff5b1150741c1f241fdfe9901ced10c7",
-  "installer_size": 91972043,
-  "installer_url": "https://github.com/sajiidoji/carimprint-releases/releases/download/v2.3.3/CARIMPRINT_Installer.exe"
+  "changelog": "• Исправлена работа STROBE PRO после засыпания/пробуждения автомобиля (переподключение HSFZ TCP-сокета при каждом запуске и закрытие при остановке)",
+  "installer_sha256": "01615098c85ae4de73e737dd3d8a06d004333bcffde1acc48b95b6f9aa124be0",
+  "installer_size": 91976213,
+  "installer_url": "https://github.com/sajiidoji/carimprint-releases/releases/download/v2.3.4/CARIMPRINT_Installer.exe"
 }
