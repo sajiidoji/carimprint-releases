@@ -1,11 +1,11 @@
 {
-  "version": "2.3.2",
-  "release_date": "2026-12-01",
-  "url": "https://github.com/sajiidoji/carimprint-releases/releases/download/v2.3.2/CARIMPRINT_Installer.exe",
-  "sha256": "77c7fc97005b231ecb7abf8f086c129099747015fc7c8b6458beb651a61881ae",
+  "version": "2.3.3",
+  "release_date": "2026-12-10",
+  "url": "https://github.com/sajiidoji/carimprint-releases/releases/download/v2.3.3/CARIMPRINT_Installer.exe",
+  "sha256": "15cdffc18f828277c773a5cbd4a9bc41ff5b1150741c1f241fdfe9901ced10c7",
   "mandatory": false,
-  "changelog": "• Добавлено PRO-приложение STROBE PRO (strobe_ctrl v1.0.0) — стробоскопы дальнего света (Wig-Wag, Quad Burst, Double Flash, Hyper Sync)\n• Прямое HSFZ TCP-соединение с BDC для сверхбыстрого синхронного мигания без задержек и без ошибок по ДХО/поворотникам",
-  "installer_sha256": "77c7fc97005b231ecb7abf8f086c129099747015fc7c8b6458beb651a61881ae",
-  "installer_size": 91968584,
-  "installer_url": "https://github.com/sajiidoji/carimprint-releases/releases/download/v2.3.2/CARIMPRINT_Installer.exe"
+  "changelog": "• Исправлена ошибка 'Invalid packet blocking' при удалённой передаче крупных файлов (Remote Connection / Radmin + ENET)\n• Добавлены автоматические повторы SSH-подключения и переподключения при докачке файлов, уменьшен размер чанка для стабильной работы через ENET-форвардер",
+  "installer_sha256": "15cdffc18f828277c773a5cbd4a9bc41ff5b1150741c1f241fdfe9901ced10c7",
+  "installer_size": 91972043,
+  "installer_url": "https://github.com/sajiidoji/carimprint-releases/releases/download/v2.3.3/CARIMPRINT_Installer.exe"
 }
