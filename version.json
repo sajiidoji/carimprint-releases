@@ -1,11 +1,11 @@
 {
-  "version": "2.3.4",
-  "release_date": "2026-12-10",
-  "url": "https://github.com/sajiidoji/carimprint-releases/releases/download/v2.3.4/CARIMPRINT_Installer.exe",
-  "sha256": "01615098c85ae4de73e737dd3d8a06d004333bcffde1acc48b95b6f9aa124be0",
+  "version": "2.3.5",
+  "release_date": "2026-12-12",
+  "url": "https://github.com/sajiidoji/carimprint-releases/releases/download/v2.3.5/CARIMPRINT_Installer.exe",
+  "sha256": "ecfa6836eb1e48a997b08c1a01e8a31d4545daabdf18008863aeef9f7fcd7683",
   "mandatory": false,
-  "changelog": "• Исправлена работа STROBE PRO после засыпания/пробуждения автомобиля (переподключение HSFZ TCP-сокета при каждом запуске и закрытие при остановке)",
-  "installer_sha256": "01615098c85ae4de73e737dd3d8a06d004333bcffde1acc48b95b6f9aa124be0",
-  "installer_size": 91976213,
-  "installer_url": "https://github.com/sajiidoji/carimprint-releases/releases/download/v2.3.4/CARIMPRINT_Installer.exe"
+  "changelog": "• Повышена стабильность работы программы и оптимизирована загрузка приложений\n• Улучшена общая производительность и быстродействие модулей для MGU",
+  "installer_sha256": "ecfa6836eb1e48a997b08c1a01e8a31d4545daabdf18008863aeef9f7fcd7683",
+  "installer_size": 92944668,
+  "installer_url": "https://github.com/sajiidoji/carimprint-releases/releases/download/v2.3.5/CARIMPRINT_Installer.exe"
 }
