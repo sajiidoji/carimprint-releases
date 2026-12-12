@@ -1,11 +1,11 @@
 {
-  "version": "2.3.7",
+  "version": "2.3.8",
   "release_date": "2026-12-12",
-  "url": "https://github.com/sajiidoji/carimprint-releases/releases/download/v2.3.7/CARIMPRINT_Installer.exe",
-  "sha256": "a77e6a4890c46a6b4431919acc67c5ba66cccb62e419d36330f7ad7fb3b55f42",
+  "url": "https://github.com/sajiidoji/carimprint-releases/releases/download/v2.3.8/CARIMPRINT_Installer.exe",
+  "sha256": "ddc80fdd2ba3d48e51caac42b92fc64d36e0457b4ca249e4741ff666a579a92e",
   "mandatory": false,
   "changelog": "• Повышена стабильность работы программы и оптимизирована загрузка приложений\n• Оптимизировано приложение Strobe Pro (быстрое подключение и стабильная работа после сна автомобиля)\n• Улучшена общая производительность модулей для MGU",
-  "installer_sha256": "a77e6a4890c46a6b4431919acc67c5ba66cccb62e419d36330f7ad7fb3b55f42",
-  "installer_size": 92948518,
-  "installer_url": "https://github.com/sajiidoji/carimprint-releases/releases/download/v2.3.7/CARIMPRINT_Installer.exe"
+  "installer_sha256": "ddc80fdd2ba3d48e51caac42b92fc64d36e0457b4ca249e4741ff666a579a92e",
+  "installer_size": 92950078,
+  "installer_url": "https://github.com/sajiidoji/carimprint-releases/releases/download/v2.3.8/CARIMPRINT_Installer.exe"
 }
